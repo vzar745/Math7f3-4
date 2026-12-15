@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17324d">
+<title>آزمون ریاضی هفتم | دبیرستان قائم مقام فراهانی</title>
+<style>
+:root{--navy:#17324d;--blue:#2563eb;--teal:#0f766e;--ink:#172033;--muted:#64748b;--line:#dbe3ed;--bg:#f3f7fb;--red:#b91c1c;--green:#15803d}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#eaf2fb,#f8fafc 55%,#e8f5f1);font-family:Tahoma,Arial,sans-serif;color:var(--ink);line-height:1.9}
+.wrap{max-width:940px;margin:22px auto;padding:12px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 12px 35px #17324d12}
+header{text-align:center;margin-bottom:16px}.tag{display:inline-block;background:#dbeafe;color:#1d4ed8;padding:3px 14px;border-radius:30px;font-size:13px;font-weight:bold}
+h1{font-size:clamp(21px,4vw,30px);color:var(--navy);margin:8px 0}h2{font-size:20px;color:var(--navy);margin:0 0 12px}.sub,.small{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.field label{display:block;font-weight:bold;font-size:14px;margin-bottom:5px}.field input{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:11px;font:inherit}
+.btn{border:0;border-radius:12px;padding:11px 22px;font:inherit;font-weight:bold;cursor:pointer;background:var(--blue);color:#fff}.btn:disabled{opacity:.4;cursor:not-allowed}.btn.secondary{background:#e2e8f0;color:#243449}.btn.danger{background:var(--red)}.btn.green{background:var(--green)}
+.actions{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:20px}.notice{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;padding:12px 15px;border-radius:12px;font-size:13px;margin:14px 0}.info{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.pill{background:#f1f5f9;border-radius:30px;padding:5px 13px;font-size:13px}
+.hidden{display:none!important}.topbar{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.timer{font-size:20px;font-weight:bold;color:var(--green);background:#ecfdf5;padding:5px 14px;border-radius:12px;font-variant-numeric:tabular-nums}.timer.warning{color:var(--red);background:#fef2f2}
+.progress{height:9px;background:#e2e8f0;border-radius:20px;overflow:hidden;margin:12px 0 20px}.progress>div{height:100%;background:linear-gradient(90deg,#2563eb,#0d9488);width:0%;transition:width .2s}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:13px}.qtext{font-size:19px;font-weight:bold;margin:15px 0 20px;line-height:2.1}
+.clock-ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;text-align:left;direction:ltr;unicode-bidi:isolate;font-family:Arial,sans-serif;letter-spacing:0}.math-run{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:Arial,Tahoma,sans-serif;font-weight:700;white-space:nowrap;padding:0 2px}.options{display:grid;gap:10px}.option{display:flex;gap:12px;min-height:54px;align-items:center;padding:12px 14px;border:1.5px solid var(--line);border-radius:13px;cursor:pointer;background:white;text-align:right;font:inherit;width:100%}.option:hover{border-color:#93c5fd;background:#f8fbff}.option.selected{border-color:var(--blue);background:#eff6ff}.letter{width:30px;height:30px;flex:0 0 30px;border-radius:9px;background:#eef2f7;text-align:center;font-weight:bold}.selected .letter{background:var(--blue);color:white}
+.identity-result{font-size:20px;font-weight:800;color:var(--navy);margin:8px 0 16px;text-align:center}.resultbox{background:#f0fdf4;border-radius:15px;padding:15px;text-align:center}.resultscore{font-size:42px;font-weight:bold;color:var(--green)}.review{border:1px solid var(--line);border-radius:13px;padding:14px;margin:12px 0}.review.good{border-right:5px solid var(--green)}.review.bad{border-right:5px solid var(--red)}
+@media(max-width:650px){.wrap{margin:8px auto;padding:8px}.card{padding:16px}.grid{grid-template-columns:1fr}.qtext{font-size:17px}.actions .btn{flex:1}.topbar{align-items:flex-start}}
+@media print{body{background:white}.wrap{max-width:none;margin:0}.card{box-shadow:none;border:0}.btn{display:none!important}.review{break-inside:avoid}}
+</style></head>
+<body><div class="wrap">
+<header><span class="tag">دبیرستان قائم مقام فراهانی</span><h1>آزمون آنلاین ریاضی پایه هفتم</h1><div class="sub">فصل سوم: جبر و معادله &nbsp; | &nbsp; فصل چهارم: هندسه و استدلال</div></header>
+<section id="start" class="card">
+<h2>مشخصات دانش‌آموز</h2><p class="sub">مشخصات را وارد کنید. آزمون پس از شروع زمان‌سنجی می‌شود.</p>
+<div class="grid"><div class="field"><label>نام</label><input id="first" maxlength="40" autocomplete="given-name"></div><div class="field"><label>نام خانوادگی</label><input id="last" maxlength="50" autocomplete="family-name"></div><div class="field"><label>نام پدر</label><input id="father" maxlength="40"></div></div>
+<div class="info"><span class="pill">۲۰ سؤال؛ ۱۰ سؤال از هر فصل</span><span class="pill">۱۸ چهارگزینه‌ای + ۲ صحیح/غلط</span><span class="pill">۲۰ دقیقه</span><span class="pill">نمره از ۲۰</span></div>
+<div class="notice"><b>قوانین آزمون:</b> هر سؤال یک نمره دارد و نمره منفی ندارد. برای رفتن به سؤال بعد باید پاسخ را ثبت کنید. بازگشت به سؤال‌های قبلی ممکن نیست. با پایان زمان، آزمون خودکار ثبت می‌شود.</div>
+
+<div class="actions"><span class="small">پس از پایان، نتیجهٔ آزمون نمایش داده می‌شود.</span><button class="btn" id="begin">شروع آزمون</button></div><div id="lockedMsg" class="notice hidden"></div>
+</section>
+<section id="exam" class="card hidden">
+<div class="topbar"><div><b id="studentLabel"></b><div class="small">پاسخ هر سؤال را انتخاب کنید.</div></div><div id="timer" class="timer">۲۰:۰۰</div></div>
+<div class="progress"><div id="bar"></div></div><div class="qmeta"><span id="qnumber"></span><span id="chapter"></span><span id="qtype"></span></div>
+<div id="qtext" class="qtext"></div><div id="options" class="options"></div>
+<div class="actions"><span class="small" id="answeredCount"></span><button class="btn" id="next">ثبت پاسخ و سؤال بعد</button></div>
+<div class="actions"><span class="small">پس از رفتن به سؤال بعد، امکان بازگشت وجود ندارد.</span><button class="btn danger" id="finish" disabled>پایان و ثبت آزمون</button></div>
+</section>
+<section id="result" class="card hidden">
+<h2>نتیجه آزمون</h2><div id="identityResult" class="identity-result"></div><div class="resultbox"><div class="resultscore" id="score">۰ از ۲۰</div><b id="percent"></b><div id="summary" class="small"></div></div>
+<div class="info" id="stats"></div>
+<div class="actions"><button class="btn green" id="shareScore">اشتراک‌گذاری تصویر نتیجه</button><button class="btn secondary" onclick="window.print()">چاپ نتیجه</button></div>
+<p class="small" id="shareStatus">نتیجه به‌صورت تصویر آمادهٔ اشتراک‌گذاری است.</p>
+
+</section></div>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id),KEY='math7_ch3_ch4_exam_v2',COUNT_KEY='math7_ch3_ch4_attempts';
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a, pick=a=>a[rnd(0,a.length-1)];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=rnd(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+function mc(q,correct,wrong,explain,chapter){
+ const c=String(correct),pool=[c];
+ for(const w of wrong.map(String)){const v=String(w);if(v!==c&&!pool.includes(v))pool.push(v)}
+ // اگر گزینه‌ای به علت هم‌ارزی یا تکرار حذف شد، گزینهٔ متمایز و نامعادلی جایگزین می‌شود.
+ if(pool.length<4 && /^-?\d+(?:\.\d+)?$/.test(c)){
+  const base=Number(c);for(let d=1;pool.length<4&&d<20;d++){for(const v of [String(base+d),String(base-d)])if(!pool.includes(v))pool.push(v)}
+ }else if(pool.length<4 && /[a-zA-Z]/.test(c)){
+  for(const suffix of [' + ۱',' − ۱',' + ۲',' − ۲',' + ۳',' − ۳']){const v=`(${c})${suffix}`;if(!pool.includes(v))pool.push(v);if(pool.length===4)break}
+ }else if(pool.length<4){
+  for(const v of ['هیچ‌یک از موارد بالا','همهٔ موارد بالا']){if(!pool.includes(v))pool.push(v);if(pool.length===4)break}
+ }
+ const opts=shuffle(pool.slice(0,4));return {q,opts,answer:opts.indexOf(c),explain,chapter,type:'چهارگزینه‌ای'}
+}
+function tf(q,correct,explain,chapter){let opts=shuffle(['درست','نادرست']);return {q,opts,answer:opts.indexOf(correct?'درست':'نادرست'),explain,chapter,type:'صحیح / غلط'}}
+function make3(){
+ const out=[];
+ // ۱) درست/نادرست
+ {const v=pick([['دو جملهٔ ۲y و ۲x با یکدیگر متشابه‌اند.',false,'قسمت حرفی دو جمله یکسان نیست.'],['جمله‌های ۵a و ‎−۳a متشابه‌اند.',true,'قسمت حرفی هر دو جمله a است.'],['جمله‌های ۴ab و ۴a متشابه‌اند.',false,'قسمت حرفی دو جمله یکسان نیست.'],['جمله‌های ۷x و ‎−۲x متشابه‌اند.',true,'قسمت حرفی هر دو جمله x است.'],['جمله‌های ۳ab و ‎−۵ab متشابه‌اند.',true,'قسمت حرفی هر دو جمله ab است.'],['جمله‌های ۴a و ‎−۲b متشابه‌اند.',false,'قسمت حرفی دو جمله یکسان نیست.'],['در عبارت ۵x+۳، عدد ۵ ضریب عددی x است.',true,'عدد ۵ در x ضرب شده است.'],['در عبارت ۷a−۴، عدد ۴ ضریب عددی a است.',false,'عدد ۴ جملهٔ ثابت است.']]);out.push(tf(v[0],v[1],v[2],'فصل سوم'));}
+ // ۲) تشخیص دو جمله متشابه
+ {if(Math.random()<.35){let a=rnd(2,5),b=rnd(-8,5),n=rnd(4,10),ans=a*n+b;out.push(mc(`اگر جملهٔ nام یک دنباله با رابطهٔ ${a}n ${b<0?'−':'+'} ${Math.abs(b)} باشد، جملهٔ ${n}ام کدام است؟`,ans,[ans+a,ans-a,a*n-b],'به‌جای n عدد خواسته‌شده را قرار می‌دهیم و محاسبه می‌کنیم.','فصل سوم'))}else{let x=pick(['a','b','x','y','m']),u=rnd(2,9),v=rnd(2,9),z=pick(['a','b','x','y','m'].filter(t=>t!==x));out.push(mc('کدام گزینه دو جملهٔ متشابه را نشان می‌دهد؟',`${u}${x} و ${v}${x}`,[`${u}${x} و ${v}${z}`,`${u}${x} و ${v}${x}${z}`,`${u}${x}${z} و ${v}${x}`],'برای متشابه بودن، قسمت حرفی دو جمله باید دقیقاً یکسان باشد.','فصل سوم'))}}
+ // ۳) جمع دو عبارت جبری ساده
+ {let x=pick(['x','a','y']),a=rnd(2,9),b=rnd(1,8),c=rnd(1,8),d=rnd(1,7),ans=`${a+c}${x} + ${b+d}`;
+ out.push(mc(`حاصل ساده‌شدهٔ (${a}${x} + ${b}) + (${c}${x} + ${d}) کدام است؟`,ans,[`${a+c}${x} + ${b-d}`,`${a*c}${x} + ${b+d}`,`${a+c+b+d}${x}`],'جمله‌های متشابه را با هم جمع می‌کنیم و عددهای ثابت را نیز جداگانه جمع می‌کنیم.','فصل سوم'))}
+ // ۴) مقدار عددی
+ {let x=rnd(1,9),a=rnd(2,6),b=rnd(-8,8),v=a*x+b,sg=b<0?'−':'+';
+ out.push(mc(`مقدار عبارت ${a}x ${sg} ${Math.abs(b)} به‌ازای x = ${fa(x)} کدام است؟`,v,[v+a,v-a,a*x-b],`به‌جای x عدد ${fa(x)} قرار می‌دهیم: ${a}×(${fa(x)}) ${sg} ${Math.abs(b)} = ${v}.`,'فصل سوم'))}
+ // ۵) معادله ax+b=c
+ {let x=rnd(2,9),a=rnd(2,6),b=rnd(1,9),c=a*x+b;
+ out.push(mc(`جواب معادلهٔ ${a}x + ${b} = ${c} کدام است؟`,x,[x+1,x-1,c-b],`ابتدا ${b} را از دو طرف کم می‌کنیم؛ سپس دو طرف را بر ${a} تقسیم می‌کنیم.`,'فصل سوم'))}
+ // ۶) جبری به کلامی
+ {let k=rnd(2,9),b=rnd(1,9);while(b===k)b=rnd(1,9);let x=pick(['x','a','n']);
+ out.push(mc(`عبارت ${k}${x} − ${b} به کدام عبارت کلامی اشاره دارد؟`,`${b} واحد کمتر از ${k} برابر عددی`,[`${b} واحد بیشتر از ${k} برابر عددی`,`${k} واحد کمتر از ${b} برابر عددی`,`${k} واحد بیشتر از ${b} برابر عددی`],'','فصل سوم'))}
+ // ۷) کلامی به جبری؛ صورت سؤال مطابق الگوی درخواستی
+ {let a=rnd(1,9),b=rnd(2,9),x=pick(['x','a','n']);
+ let more=Math.random()<.5;out.push(mc(`عبارت کلامی «${a} واحد ${more?'بیشتر':'کمتر'} از ${b} برابر عددی» را به صورت جبری بنویسید.`,`${b}${x} ${more?'+':'−'} ${a}`,[`${b}(${x} ${more?'-':'+'} ${a})`,`${a}${x} ${more?'-':'+'} ${b}`,`${b}${x} ${more?'−':'+'} ${a*2}`],'ابتدا b برابر عدد را به صورت bx می‌نویسیم؛ سپس a واحد را اضافه یا کم می‌کنیم.','فصل سوم'))}
+ // ۸) یک مسئله و معادله
+ {let k=rnd(2,8),b=rnd(1,9);while(b===k)b=rnd(1,9);let c=k*rnd(3,8)-b,x=pick(['x','n']);
+ out.push(mc(`از ${k} برابر عددی، ${b} واحد کم کرده‌ایم و حاصل ${c} شده است. معادلهٔ درست کدام است؟`,`${k}${x} − ${b} = ${c}`,[`${k}${x} + ${b} = ${c}`,`${b}${x} − ${k} = ${c}`,`${k}(${x} − ${b}) = ${c}`],'«چند برابر عدد» به صورت ضرب و «کم کرده‌ایم» به صورت تفریق نوشته می‌شود.','فصل سوم'))}
+ // ۹) مساحت یا محیط مستطیل/مربع با نمادهای جبری ساده
+ {let shape=pick(['rectangle','square']),askArea=Math.random()<.5;
+  let question,correct,wrong,explanation;
+  if(shape==='rectangle'){
+   question=`${askArea?'مساحت':'محیط'} مستطیلی به طول a و عرض b کدام عبارت جبری است؟`;
+   correct=askArea?'a × b':'2a + 2b';
+   wrong=askArea?['a + b','2a + 2b','2a × b']:['a × b','a + b','2a + b'];
+   explanation=askArea?'مساحت مستطیل از ضرب طول در عرض به دست می‌آید.':'محیط مستطیل برابر مجموع دو طول و دو عرض است.';
+  }else{
+   question=`${askArea?'مساحت':'محیط'} مربعی به ضلع a کدام عبارت جبری است؟`;
+   correct=askArea?'a × a':'4a';
+   wrong=askArea?['4a','2a','a + a']:['a × a','2a','a + a'];
+   explanation=askArea?'مساحت مربع از ضرب ضلع در خودش به دست می‌آید.':'محیط مربع از جمع چهار ضلع مساوی به دست می‌آید.';
+  }
+  out.push(mc(question,correct,wrong,explanation,'فصل سوم'))}
+ // ۱۰) پرانتز
+ {let a=rnd(2,5),b=rnd(1,7),c=rnd(2,6),d=rnd(1,7),x=pick(['x','a','y']),coef=2*a+c,constant=-2*b+d,ans=`${coef}${x} ${constant<0?'−':'+'} ${Math.abs(constant)}`;
+ out.push(mc(`عبارت ۲(${a}${x} − ${b}) + ${c}${x} + ${d} را ساده کنید.`,ans,[`${coef}${x} + ${2*b+d}`,`${a+c}${x} − ${2*b+d}`,`${coef+1}${x} + ${Math.abs(constant)+3}`],'عدد بیرون پرانتز را در همه جمله‌های داخل پرانتز ضرب می‌کنیم؛ سپس جمله‌های متشابه را جمع می‌کنیم.','فصل سوم'))}
+ return out;
+}
+function make4(){
+ const out=[];
+ {const v=pick([['دو زاویهٔ متقابل به رأس با هم مساوی‌اند.',true,''],['هر مستطیل یک چهارضلعی منتظم است.',false,''],['پاره‌خط از دو طرف محدود است.',true,''],['مجموع دو زاویهٔ ۵۳ و ۳۷ درجه برابر ۹۰ درجه است.',true,''],['با سه پاره‌خط ۲، ۳ و ۵ سانتی‌متری می‌توان مثلث ساخت.',false,''],['هر دو شکل قابل انطباق، همنهشت‌اند.',true,''],['دو زاویه که مجموعشان ۱۸۰ درجه باشد مکمل‌اند.',true,''],['دو زاویه که مجموعشان ۹۰ درجه باشد متمم‌اند.',true,''],['از دو نقطهٔ متمایز فقط یک خط راست می‌گذرد.',true,''],['هر چندضلعی منتظم، ضلع‌های برابر و زاویه‌های برابر دارد.',true,''],['مجموع زاویه‌های داخلی هر مثلث ۱۸۰ درجه است.',true,''],['مجموع زاویه‌های داخلی یک چهارضلعی ۳۶۰ درجه است.',true,''],['هر چندضلعی مقعر، دست‌کم یک زاویهٔ داخلی بزرگ‌تر از ۱۸۰ درجه دارد.',true,''],['با سه پاره‌خط ۳، ۴ و ۸ سانتی‌متری می‌توان مثلث ساخت.',false,''],['دو زاویهٔ ۷۵ و ۱۰۵ درجه متمم یکدیگرند.',false,''],['مستطیل چهار زاویهٔ راست دارد.',true,''],['در هر مثلث، هر ضلع از مجموع دو ضلع دیگر بزرگ‌تر است.',false,''],['مثلث متساوی‌الاضلاع یک چندضلعی منتظم است.',true,''],['هر خط شکستهٔ بسته‌ای که ضلع‌هایش همدیگر را قطع نکنند چندضلعی است.',true,''],['با افزایش تعداد ضلع‌های چندضلعی منتظم، شکل به دایره نزدیک‌تر می‌شود.',true,'']]);out.push(tf(v[0],v[1],v[2],'فصل چهارم'));}
+ // خط، نیم خط، پاره خط
+ {let kind=pick(['پاره‌خط','نیم‌خط','خط راست']);
+ let q=kind==='پاره‌خط'?'قسمتی از خط که از دو طرف محدود باشد چه نام دارد؟':kind==='نیم‌خط'?'قسمتی از خط که یک مبدأ دارد و از طرف دیگر ادامه می‌یابد چه نام دارد؟':'شکلی که از دو طرف بی‌نهایت ادامه دارد چه نام دارد؟';
+ out.push(mc(q,kind,['پاره‌خط','نیم‌خط','خط راست'].filter(v=>v!==kind),'پاره‌خط دو انتهای محدود، نیم‌خط یک مبدأ و خط راست دو سوی نامحدود دارد.','فصل چهارم'))}
+ // مکمل یا متمم
+ {let type=pick(['متمم','مکمل']),sum=type==='متمم'?90:180,ang=rnd(type==='متمم'?15:95,type==='متمم'?75:165),ans=sum-ang;
+ out.push(mc(`مقدار ${type} زاویهٔ ${ang} درجه چند درجه است؟`,ans,[sum+ang,ang,Math.abs(ang-90)],`مجموع دو زاویهٔ ${type} ${sum} درجه است؛ بنابراین ${sum}−${ang}=${ans}.`,'فصل چهارم'))}
+ // محدب/مقعر
+ {let convex=Math.random()<.5,correct=convex?'محدب (گوژ)':'مقعر (کاو)';
+ out.push(mc(`چندضلعی‌ای که ${convex?'تمام زاویه‌های داخلی آن کمتر از ۱۸۰ درجه است':'حداقل یک زاویهٔ داخلی بزرگ‌تر از ۱۸۰ درجه دارد'} چه نام دارد؟`,correct,[convex?'مقعر (کاو)':'محدب (گوژ)','منتظم'],'در چندضلعی محدب همه زاویه‌های داخلی کمتر از ۱۸۰ درجه‌اند؛ در مقعر دست‌کم یک زاویه بزرگ‌تر از ۱۸۰ درجه است.','فصل چهارم'))}
+ // مثلث قائم الزاویه
+ {let ang=rnd(15,75),ans=90-ang;
+ out.push(mc(`در یک مثلث قائم‌الزاویه، یکی از زاویه‌های تند ${ang} درجه است. زاویهٔ تند دیگر چند درجه است؟`,ans,[180-ang,90+ang,ang],'دو زاویهٔ تند مثلث قائم‌الزاویه متمم‌اند و مجموعشان ۹۰ درجه است.','فصل چهارم'))}
+ // نقطه وسط پاره خط؛ فقط یک گزینه درست
+ {out.push(mc('نقطهٔ C وسط پاره‌خط AB است. کدام رابطه بین پاره‌خط‌ها درست است؟','AC = CB',['AC + CB = ۲AB','AB = ۲AC + CB','۲AB = AC'],'','فصل چهارم'))}
+ // تبدیل هندسی
+ {out.push(mc('کدام تبدیل، شکل را بدون چرخش و وارونگی فقط جابه‌جا می‌کند؟','انتقال',['دوران','تقارن محوری','هیچ‌کدام'],'در انتقال، شکل بدون چرخش یا وارونگی در یک جهت جابه‌جا می‌شود.','فصل چهارم'))}
+ // چندضلعی منتظم
+ {out.push(mc('در یک چندضلعی منتظم کدام ویژگی برقرار است؟','همه ضلع‌ها و همه زاویه‌ها با هم برابرند',['فقط همه ضلع‌ها برابرند','فقط همه زاویه‌ها برابرند','فقط قطرها برابرند'],'در چندضلعی منتظم همه ضلع‌ها با هم و همه زاویه‌ها با هم برابرند.','فصل چهارم'))}
+ // تعداد نیم خط از نقاط خط
+ {let n=rnd(1,9),ans=2*n;
+ out.push(mc(`اگر روی یک خط راست ${n} نقطه قرار دهیم، چند نیم‌خط به وجود می‌آید؟`,ans,[n,ans+1,n+2],'','فصل چهارم'))}
+ // ساعت؛ فقط ساعت‌های کامل و فقط با حروف فارسی
+ {const pool=[['سه','راست'],['شش','نیم‌صفحه'],['دو','تند'],['چهار','باز'],['نه','راست'],['یک','تند'],['پنج','باز'],['ده','تند'],['هشت','باز'],['هفت','باز']];const [word,kind]=pick(pool),wrong=['تند','راست','باز','نیم‌صفحه'].filter(v=>v!==kind);
+ out.push(mc(`در ساعت ${word}، زاویهٔ کوچک‌تر بین عقربهٔ ساعت‌شمار و دقیقه‌شمار چه نوع زاویه‌ای است؟`,kind,wrong,'در ساعت‌های کامل، دقیقه‌شمار روی عدد دوازده قرار دارد. زاویهٔ کوچک‌تر را از فاصلهٔ عقربهٔ ساعت‌شمار تا دوازده تشخیص می‌دهیم.','فصل چهارم'))}
+ return out;
+}
+function buildExam(){
+ // هر آزمون دقیقاً از هر ریزموضوع یک سؤال دارد؛ پارامترها و گزینه‌ها تصادفی می‌شوند.
+ return shuffle([...make3(),...make4()]).map(q=>{let correct=q.opts[q.answer],opts=shuffle(q.opts);return {...q,opts,answer:opts.indexOf(correct)}});
+}
+let state=null,timer=null;
+function save(){localStorage.setItem(KEY,JSON.stringify(state))}
+function show(id){['start','exam','result'].forEach(x=>$(x).classList.toggle('hidden',x!==id))}
+function start(){
+ let first=$('first').value.trim(),last=$('last').value.trim(),father=$('father').value.trim();if(!first||!last||!father){alert('نام، نام خانوادگی و نام پدر را وارد کنید.');return}
+ 
+ state={first,last,father,exitCount:0,questions:buildExam(),answers:Array(20).fill(null),index:0,startedAt:Date.now(),endAt:Date.now()+20*60*1000,finished:false,attempt:Number(localStorage.getItem(COUNT_KEY)||0)+1};
+ localStorage.setItem(COUNT_KEY,String(state.attempt));save();show('exam');render();tick();if(timer)clearInterval(timer);timer=setInterval(tick,1000);
+}
+function putMixed(el,str){
+ el.textContent='';
+ const source=String(str),clockRe=/<span class="clock-ltr" dir="ltr">(\d{1,2}:\d{2})<\/span>/g;
+ const chunks=[];let last=0,m;
+ while((m=clockRe.exec(source))){chunks.push({text:source.slice(last,m.index)});chunks.push({text:m[1],clock:true});last=clockRe.lastIndex}
+ chunks.push({text:source.slice(last)});
+ const mathRe=/(?:[0-9۰-۹a-zA-Z]+\s*)?\([^()]*\)|[0-9۰-۹a-zA-Z]+(?:\s*[=+−\-×÷*/]\s*[0-9۰-۹a-zA-Z]+)*/g;
+ for(const chunk of chunks){
+  if(chunk.clock){const sp=document.createElement('span');sp.className='clock-ltr';sp.dir='ltr';sp.textContent=chunk.text;el.appendChild(sp);continue}
+  let pos=0,part;while((part=mathRe.exec(chunk.text))){if(part.index>pos)el.appendChild(document.createTextNode(chunk.text.slice(pos,part.index)));const sp=document.createElement('bdi');sp.className='math-run';sp.dir='ltr';sp.textContent=part[0];el.appendChild(sp);pos=mathRe.lastIndex}if(pos<chunk.text.length)el.appendChild(document.createTextNode(chunk.text.slice(pos)));mathRe.lastIndex=0;
+ }
+}
+function render(){
+ let i=state.index,q=state.questions[i];$('studentLabel').textContent=state.first+' '+state.last;
+ $('qnumber').textContent=`سؤال ${fa(i+1)} از ۲۰`;$('chapter').textContent=q.chapter;$('qtype').textContent=q.type;putMixed($('qtext'),q.q);
+ $('options').innerHTML='';q.opts.forEach((o,j)=>{let b=document.createElement('button');b.type='button';b.className='option'+(state.answers[i]===j?' selected':'');let l=document.createElement('span');l.className='letter';l.textContent=fa(j+1);let t=document.createElement('span');putMixed(t,o);b.append(l,t);b.onclick=()=>{state.answers[i]=j;save();renderOptionsOnly()};$('options').appendChild(b)});
+ $('answeredCount').textContent=`پاسخ این سؤال: ${state.answers[i]===null?'ثبت نشده':'ثبت شده'}`;$('next').textContent=i===19?'آخرین سؤال':'ثبت پاسخ و سؤال بعد';$('next').disabled=state.answers[i]===null||i===19;$('finish').disabled=i!==19;$('bar').style.width=((i+1)/20*100)+'%';
+}
+function renderOptionsOnly(){let i=state.index;$('options').querySelectorAll('.option').forEach((b,j)=>b.classList.toggle('selected',state.answers[i]===j));$('answeredCount').textContent='پاسخ این سؤال: ثبت شده';$('next').disabled=state.answers[i]===null||i===19}
+function tick(){if(!state||state.finished)return;let left=Math.max(0,Math.ceil((state.endAt-Date.now())/1000)),m=Math.floor(left/60),s=left%60;$('timer').textContent=`${fa(String(m).padStart(2,'0'))}:${fa(String(s).padStart(2,'0'))}`;$('timer').classList.toggle('warning',left<=300);if(left<=0){clearInterval(timer);finish(true)}}
+function finish(auto=false){if(!state||state.finished)return;if(!auto&&!confirm('آزمون ثبت نهایی شود؟ پس از ثبت امکان تغییر پاسخ‌ها وجود ندارد.'))return;state.finished=true;state.finishedAt=Date.now();save();clearInterval(timer);result();show('result')}
+function result(){
+ let correct=0,c3=0,c4=0,u=0;
+ state.questions.forEach((q,i)=>{if(state.answers[i]===null)u++;else if(state.answers[i]===q.answer){correct++;if(q.chapter==='فصل سوم')c3++;else c4++}});
+ let elapsed=Math.max(0,Math.round(((state.finishedAt||Date.now())-state.startedAt)/60000));
+ $('identityResult').textContent=`${state.first} ${state.last} | نام پدر: ${state.father||'—'}`;$('score').textContent=`${fa(correct)} از ۲۰`;$('percent').textContent=`${fa(correct*5)} درصد`;
+ $('summary').textContent=correct>=18?'عملکرد بسیار خوب':correct>=15?'عملکرد خوب':correct>=10?'نیازمند مرور و تمرین بیشتر':'پیشنهاد می‌شود مباحث دو فصل را دوباره مطالعه کنید.';
+ $('stats').innerHTML=`<span class="pill">فصل سوم: ${fa(c3)} از ۱۰</span><span class="pill">فصل چهارم: ${fa(c4)} از ۱۰</span><span class="pill">بی‌پاسخ: ${fa(u)}</span><span class="pill">زمان مصرف‌شده: ${fa(elapsed)} دقیقه</span><span class="pill">تعداد دفعات آزمون: ${fa(state.attempt||1)}</span><span class="pill">تعداد خروج از برنامه: ${fa(state.exitCount||0)}</span>`;
+}
+async function makeResultImage(){
+ const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');canvas.width=1080;canvas.height=760;
+ const correct=state.questions.filter((q,i)=>state.answers[i]===q.answer).length;
+ const c3=state.questions.filter((q,i)=>q.chapter==='فصل سوم'&&state.answers[i]===q.answer).length,c4=correct-c3;
+ const g=ctx.createLinearGradient(0,0,1080,760);g.addColorStop(0,'#eff6ff');g.addColorStop(1,'#ecfdf5');ctx.fillStyle=g;ctx.fillRect(0,0,1080,760);
+ ctx.fillStyle='#17324d';ctx.textAlign='center';ctx.font='bold 48px Tahoma';ctx.fillText('دبیرستان قائم مقام فراهانی',540,85);ctx.font='bold 42px Tahoma';ctx.fillText('نتیجه آزمون ریاضی هفتم',540,145);
+ ctx.font='28px Tahoma';ctx.fillText('فصل سوم و چهارم',540,190);
+ ctx.fillStyle='#fff';ctx.beginPath();ctx.roundRect(100,210,880,420,28);ctx.fill();
+ ctx.fillStyle='#172033';ctx.font='bold 40px Tahoma';ctx.fillText(state.first+' '+state.last+' | نام پدر: '+(state.father||''),540,285);
+ ctx.fillStyle='#15803d';ctx.font='bold 92px Tahoma';ctx.fillText(fa(correct)+' از ۲۰',540,405);
+ ctx.fillStyle='#334155';ctx.font='30px Tahoma';ctx.fillText('فصل سوم: '+fa(c3)+' از ۱۰     |     فصل چهارم: '+fa(c4)+' از ۱۰',540,485);
+ ctx.font='27px Tahoma';ctx.fillText('درصد: '+fa(correct*5)+'٪     |     دفعات آزمون: '+fa(state.attempt||1)+'     |     خروج: '+fa(state.exitCount||0),540,550);
+ ctx.fillStyle='#64748b';ctx.font='22px Tahoma';ctx.fillText('دبیرستان قائم مقام فراهانی',540,700);
+ return await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+}
+$('shareScore').onclick=async()=>{
+ const status=$('shareStatus');status.textContent='در حال آماده‌سازی تصویر...';
+ try{const blob=await makeResultImage(),file=new File([blob],'natije-azmoon-riazi7.png',{type:'image/png'});
+ if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'نتیجه آزمون ریاضی هفتم'});status.textContent='تصویر نتیجه آمادهٔ ارسال است.'}
+ else{const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='natije-azmoon-riazi7.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);status.textContent='تصویر نتیجه ذخیره شد؛ آن را از گالری گوشی ارسال کنید.'}}
+ catch(e){status.textContent='ساخت یا اشتراک‌گذاری تصویر با مشکل روبه‌رو شد. دوباره تلاش کنید.'}
+};
+$('begin').onclick=start;$('next').onclick=()=>{if(state.answers[state.index]===null||state.index===19)return;state.index++;save();render()};
+$('finish').onclick=()=>finish(false);
+// ثبت خروج فقط یک‌بار برای هر بار ترک صفحه؛ آزمون نیمه‌تمام پس از بازگشت بازیابی می‌شود.
+let exitLogged=false;
+function logExit(){
+ if(state && !state.finished && !exitLogged){
+  state.exitCount=(state.exitCount||0)+1;
+  save();
+  exitLogged=true;
+ }
+}
+document.addEventListener('visibilitychange',()=>{
+ if(document.visibilityState==='hidden') logExit();
+ else if(document.visibilityState==='visible') exitLogged=false;
+});
+window.addEventListener('pagehide',logExit);
+
+// بازیابی آزمون نیمه‌تمام پس از بارگذاری مجدد یا بازگشت به صفحه.
+const saved=localStorage.getItem(KEY);
+if(saved){
+ try{
+  const recovered=JSON.parse(saved);
+  if(recovered && recovered.finished){
+   // آزمون قبلی تمام شده است؛ در بازکردن دوباره، صفحه شروع نمایش داده شود.
+   localStorage.removeItem(KEY);
+   show('start');
+  }else if(recovered && Array.isArray(recovered.questions) && Array.isArray(recovered.answers)){
+   state=recovered;
+   $('first').value=state.first||'';
+   $('last').value=state.last||'';
+   $('father').value=state.father||'';
+   show('exam');
+   render();
+   tick();
+   if(!state.finished) timer=setInterval(tick,1000);
+  }
+ }catch(e){
+  localStorage.removeItem(KEY);
+  show('start');
+ }
+}
+})();
+</script></body></html>
